@@ -1,10 +1,10 @@
 # Progress
 
-Captured 2026-12-14T06:39:30.478505+00:00.
+Captured 2026-12-19T03:21:44.068835+00:00.
 
 | Target | Matched / total function rows | Matched / total recorded bytes |
 | --- | --- | --- |
-| iron-man | 10,399 / 28,929 | 650,956 / 6,468,764 |
+| iron-man | 14,725 / 28,929 | 1,138,944 / 6,468,764 |
 
 Counts are stored function rows and sums of size, including libraries, imported records, duplicates and parent/funclet records where present. They are not whole-binary completion. No fresh compile, complete build or gameplay verification was performed.
 

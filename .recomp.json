@@ -5,7 +5,7 @@
   "project": "ironman_x360_remix",
   "status": "exploring",
   "approach": "Recover readable source and compare compiled functions against the original program.",
-  "notes": "Snapshot 2026-12-14: 10,399/28,929 rows marked matched; 650,956/6,468,764 recorded bytes (10.06%). Raw board records include libraries, imports and funclets; not whole-binary completion. No fresh compile, full build or gameplay verification. Public source or a release is still needed for listing.",
+  "notes": "Snapshot 2026-12-19: 14,725/28,929 rows marked matched; 1,138,944/6,468,764 recorded bytes (17.61%). Raw board records include libraries, imports and funclets; not whole-binary completion. No fresh compile, full build or gameplay verification. Public source or a release is still needed for listing.",
   "$schema": "https://recomp.fyi/schema/v1.json",
   "x-publication-approved": true,
   "x-disposition": "published"
